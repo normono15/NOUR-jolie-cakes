@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>NOUR jolie cakes</title>
+<meta name="claude:search" content="Bilingual Arabic and English website for NOUR jolie cakes, a home bakery making custom kids’ birthday cakes. Animated gallery of twelve themed cakes, a step-by-step cake design form with a booking date, a blog, and WhatsApp ordering. Bright pink and blueberry look with GSAP animation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4fbf8;--card:#fff;--ink:#272560;--mut:#6a688f;--pri:#e83e7e;--on:#fff;--yel:#ffd86b;--mint:#bff0e2;--line:#dcd9f0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17163a;--card:#23215a;--ink:#f3f1ff;--mut:#b5b2e0;--pri:#ff6fa3;--on:#1b1a40;--mint:#2c5c55;--line:#3a3877;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17163a;--card:#23215a;--ink:#f3f1ff;--mut:#b5b2e0;--pri:#ff6fa3;--on:#1b1a40;--mint:#2c5c55;--line:#3a3877;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 Cairo,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:8px 16px}
+.logo{font-weight:900;font-size:21px;color:var(--pri);text-decoration:none}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;min-width:0}
+nav a{padding:4px 12px;border-radius:99px;color:var(--ink);text-decoration:none;white-space:nowrap;font-weight:700;font-size:15px}
+nav a.cur{background:var(--pri);color:var(--on)}
+button,.btn{font:700 16px Cairo,sans-serif;background:var(--pri);color:var(--on);border:0;border-radius:99px;padding:10px 24px;cursor:pointer;text-decoration:none;display:inline-block}
+button.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+#lang,#mo{padding:4px 14px;background:var(--yel);color:#272560}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.view{display:none;max-width:1000px;margin:0 auto;padding:28px 16px 90px}.view.on{display:block}
+h1{font-size:clamp(34px,8vw,62px);line-height:1.15;margin:0 0 12px;font-weight:900}
+h2{font-size:28px;margin:0 0 8px;font-weight:900}
+.hero{position:relative;overflow:hidden;display:grid;gap:20px;align-items:center;grid-template-columns:1.1fr 1fr;padding:10px 0}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.hc{position:relative;max-width:360px;margin:auto;width:100%}.hc svg{width:100%;display:block;border-radius:36px}
+.fl{position:absolute;font-size:34px;z-index:2}
+.cf{position:absolute;top:-20px;width:9px;height:14px;border-radius:3px;pointer-events:none}
+.sub{font-size:20px;color:var(--mut);max-width:520px}
+.mq{overflow:hidden;margin:26px -16px;padding:10px 0;background:var(--yel)}
+#mq{display:flex;gap:34px;font-size:40px;white-space:nowrap;width:max-content}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:18px 0}
+.tile{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:8px 8px 12px;text-align:center;cursor:pointer;color:var(--ink);font-weight:700;font-size:16px}
+.im svg,.im img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;display:block;margin-bottom:6px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;margin:14px 0}
+.note{color:var(--mut);font-size:14px}
+.steps{padding-inline-start:22px}.steps li{margin:8px 0;font-weight:700}
+details{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 18px;margin:12px 0}
+summary{font-weight:900;cursor:pointer;display:flex;gap:12px;align-items:center}summary svg{width:54px;height:54px;border-radius:12px;flex:none}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input,select,textarea{width:100%;font:400 17px Cairo,sans-serif;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;background:var(--pri)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:6px 14px;border-radius:99px;cursor:pointer;font-weight:700}
+.chip.sel{background:var(--pri);color:var(--on);border-color:var(--pri)}
+.er{color:var(--pri);font-weight:700;display:block}
+.row{display:flex;gap:10px;justify-content:space-between;margin-top:20px;flex-wrap:wrap}
+pre{white-space:pre-wrap;font:400 15px Cairo,sans-serif;background:var(--bg);border-radius:14px;padding:12px;border:2px dashed var(--line)}
+.wa{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:28px;text-decoration:none;z-index:8}
+#bgf{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}#bgf span{position:absolute;font-size:30px;opacity:.4}main{position:relative;z-index:1}.ab{display:grid;gap:18px;grid-template-columns:1fr 1fr;align-items:center}@media(max-width:700px){.ab{grid-template-columns:1fr}}
+</style></head><body>
+<header><a class="logo" href="#home" id="brand"></a><nav id="nav"></nav><button id="mo" aria-pressed="true" aria-label="Animation">✨</button><button id="lang" aria-label="Language"></button></header>
+<div id="bgf" aria-hidden="true"></div><main>
+<section class="view" data-v="home"><div class="hero" id="hero"><div><h1 class="rv" data-i="h1"></h1><p class="sub rv" data-i="sub"></p><a class="btn rv" href="#design" data-i="cta"></a></div>
+<div class="hc" aria-hidden="true"><span class="fl" style="top:0;inset-inline-start:0">🎈</span><span class="fl" style="top:30px;inset-inline-end:0">⭐</span><span class="fl" style="bottom:10px;inset-inline-start:10px">🎉</span><div id="hcake"></div></div></div>
+<div class="mq" dir="ltr" aria-hidden="true"><div id="mq"></div></div>
+<h2 class="rv" data-i="gh"></h2><div class="grid" id="g1"></div>
+<div class="card"><h2 data-i="hh"></h2><ol class="steps" id="st1"></ol></div></section>
+<section class="view" data-v="gallery"><h1 data-i="gh"></h1><p class="sub" data-i="gp"></p><div class="grid" id="g2"></div><p class="note" data-i="note"></p></section>
+<section class="view" data-v="design"><div class="card" id="form"></div></section>
+<section class="view" data-v="how"><h1 data-i="hh"></h1><div class="card"><ol class="steps" id="st2"></ol></div><div class="card"><p data-i="policy"></p></div></section>
+<section class="view" data-v="blog"><h1 data-i="blog"></h1><div id="posts"></div></section>
+<section class="view" data-v="about"><h1 data-i="about"></h1><div class="ab card"><div id="abart"></div><p data-i="aboutp"></p></div></section>
+<section class="view" data-v="contact"><h1 data-i="contact"></h1><div class="card"><p data-i="cp"></p><a class="btn" id="cwa" target="_blank" rel="noopener">WhatsApp · 01065672229</a></div></section>
+</main>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const USE_PHOTOS=true; // true = use images/cake-1.jpg ... cake-12.jpg, falls back to drawn art
+const C={phone:"201065672229",min:3,blocked:["2026-12-25","2026-12-31"]};
+const V=["home","gallery","design","how","blog","about","contact"];
+const D={ar:{brand:"NOUR jolie cakes",home:"الرئيسية",gallery:"المعرض",design:"صمّم كيكتك",how:"إزاي بنشتغل",blog:"المدونة",about:"عنّا",contact:"تواصل",
+h1:"كيكة عيد ميلاد تحكي حكاية طفلك",sub:"بنصمم كيكات أطفال مخصوص بالاسم والشخصيات والهوايات اللي بيحبوها.",cta:"صمّم كيكة طفلك",gh:"أعمالنا",gp:"اضغط على الثيم اللي عجبك وكمّل الطلب.",note:"الرسومات الحالية مؤقتة لحد ما تتضاف صور الشغل الحقيقي.",
+hh:"إزاي بنشتغل",s1:"املا فورم تصميم الكيكة",s2:"نأكد التفاصيل والسعر معاك على واتساب",s3:"نجهّز كيكتك",s4:"استلام من عندنا أو توصيل",
+policy:"الحجز مبدئي لحد ما نأكده معاك. بنطلب عربون لتثبيت الموعد، والحجز قبل الحفلة بـ 3 أيام على الأقل.",
+aboutp:"NOUR jolie cakes مطبخ صغير بيصمم كيكات أعياد ميلاد الأطفال بتفاصيل مخصوصة لكل طفل. (عدّل النص ده بقصتك.)",cp:"أسرع طريقة للطلب أو السؤال هي واتساب. بنرد في أقرب وقت.",
+f1:"عن الطفل",f2:"بيحب إيه؟",f3:"الكيكة",f4:"الموعد والتسليم",f5:"إضافات مقترحة ومراجعة",name:"اسم الطفل",age:"هيكمّل كام سنة؟",other:"حاجة تانية بيحبها (شخصية، رياضة، لون)",flavor:"النكهة",guests:"عدد الضيوف",tiers:"عدد الأدوار",msg:"رسالة على الكيكة (اختياري)",date:"تاريخ الحفلة",area:"المنطقة",pick:"استلام",ship:"توصيل",allergy:"حساسية أكل؟ (اختياري)",sug:"مقترح",
+next:"التالي",back:"رجوع",send:"ابعت الطلب على واتساب",req:"الحقل ده مطلوب",dmin:"أقرب موعد متاح بعد 3 أيام من النهاردة",dbook:"اليوم ده محجوز، اختار يوم تاني",ok:"الحجز مبدئي لحد تأكيد الشيف.",m0:"طلب كيكة جديد من موقع NOUR jolie cakes",
+adds:"إضافات (اختياري)",ptitle:"ملخص طلبك",
+p:[["أفكار ثيمات لعيد ميلاد طفلك","ابدأ بسؤال بسيط: إيه الشخصية أو الهواية اللي بيتكلم عنها طفلك كل يوم؟ الكيكة اللي بتعكس ده بتفرحه أكتر من أي ثيم جاهز."],["إزاي تختاري حجم الكيكة","القاعدة السهلة: شريحة لكل ضيف، وزوّدي شريحتين احتياطي. للحفلات الكبيرة اطلبي كيكة بأدوار أو كيكة رئيسية مع كب كيك."],["حساسية الأكل في الحفلات","اكتبي أي حساسية في الطلب من الأول، وبلّغي الأهالي الآخرين عن مكونات الكيكة قبل الحفلة."]]},
+en:{brand:"NOUR jolie cakes",home:"Home",gallery:"Gallery",design:"Design a cake",how:"How it works",blog:"Blog",about:"About",contact:"Contact",
+h1:"A birthday cake that tells your child’s story",sub:"Custom kids’ cakes made around the name, characters and hobbies they love.",cta:"Design your child’s cake",gh:"Our work",gp:"Tap a theme you like to start your order.",note:"Current art is placeholder until real cake photos are added.",
+hh:"How it works",s1:"Fill in the cake design form",s2:"We confirm details and price on WhatsApp",s3:"We bake your cake",s4:"Pick it up or get it delivered",
+policy:"Your booking is tentative until we confirm it with you. We ask for a deposit to lock the date, and bookings need at least 3 days’ notice.",
+aboutp:"NOUR jolie cakes is a small kitchen making children’s birthday cakes, with details made for each child. (Replace this text with your story.)",cp:"WhatsApp is the fastest way to order or ask a question. We reply as soon as we can.",
+f1:"About the child",f2:"What do they love?",f3:"The cake",f4:"Date and delivery",f5:"Suggested add-ons and review",name:"Child’s name",age:"Turning how old?",other:"Anything else they love (character, sport, colour)",flavor:"Flavour",guests:"Number of guests",tiers:"Number of tiers",msg:"Message on the cake (optional)",date:"Party date",area:"Area",pick:"Pickup",ship:"Delivery",allergy:"Any food allergies? (optional)",sug:"Suggested",
+next:"Next",back:"Back",send:"Send order on WhatsApp",req:"This field is required",dmin:"The earliest date is 3 days from today",dbook:"That day is booked, please pick another",ok:"Booking is tentative until the chef confirms.",m0:"New cake order from the NOUR jolie cakes website",
+adds:"Add-ons (optional)",ptitle:"Your order summary",
+p:[["Birthday theme ideas for your child","Start with one question: which character or hobby does your child talk about every day? A cake that reflects it delights more than any ready-made theme."],["How to choose the cake size","Easy rule: one slice per guest, plus two spare. For big parties, order a tiered cake or a main cake with cupcakes."],["Food allergies at parties","Write any allergy in your order from the start, and tell other parents what is in the cake before the party."]]}};
+const TH=[["🦸","أبطال خارقين","Superheroes"],["👸","أميرات","Princesses"],["⚽","كرة قدم","Football"],["🦖","ديناصورات","Dinosaurs"],["🚀","فضاء","Space"],["🐼","حيوانات","Animals"],["🚗","سيارات","Cars"],["🦄","يونيكورن","Unicorn"],["🦋","فراشات","Butterflies"],["🎮","ألعاب فيديو","Gaming"],["🐠","عالم البحار","Ocean"],["🧸","دباديب","Teddy bears"]];
+const PAL=[["#e83e7e","#ffd86b","#bff0e2"],["#b57bff","#ffb3d9","#ffe9f3"],["#2fae5b","#ffffff","#d9f5e1"],["#58b368","#ffb347","#fff1cc"],["#4a46c8","#ffd86b","#cfd2ff"],["#ff9a56","#ffffff","#ffe3cf"],["#e8433e","#272560","#ffd9d6"],["#ff7ac6","#7ee0ff","#f3e0ff"],["#ff8fb1","#c9a7ff","#fff0f6"],["#6c5ce7","#54e1a3","#dcd8ff"],["#1fb6d4","#ffd86b","#d3f4fb"],["#c98a5a","#ffd6e7","#fdeedd"]];
+const FL=[["فانيليا","Vanilla"],["شوكولاتة","Chocolate"],["ريد فلفت","Red velvet"],["فراولة","Strawberry"]];
+const AD=[["topper","توبر باسم الطفل","Name topper"],["candle","شموع بشكل الرقم","Number candles"],["cup","كب كيك بنفس الثيم","Themed cupcakes"],["pops","كيك بوبس","Cake pops"],["fav","بوكس تذكارات للضيوف","Guest favour boxes"],["smash","كيكة صغيرة للتصوير","Mini smash cake"]];
+let L="ar",S={step:1,interests:[],addons:[],flavor:0,guests:10,tiers:1,delivery:"pick"},E={},M=true;
+try{L=localStorage.getItem("nc-lang")||"ar"}catch(e){}
+const t=k=>D[L][k]||k,$=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const wa=txt=>"https://wa.me/"+C.phone+(txt?"?text="+encodeURIComponent(txt):"");
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function minDate(){const d=new Date();d.setDate(d.getDate()+C.min);return ymd(d)}
+function art(i){const p=PAL[i%12],r=n=>((i*9301+n*49297)%233280)/233280;
+ let s=`<svg viewBox="0 0 200 200" role="img" aria-label="${TH[i%12][2]}"><rect width="200" height="200" fill="${p[2]}"/>`;
+ for(let k=0;k<16;k++)s+=`<circle cx="${r(k)*200}" cy="${r(k+30)*120}" r="${2+r(k+60)*4}" fill="#fff" opacity=".6"/>`;
+ s+=`<ellipse cx="100" cy="178" rx="86" ry="10" fill="#fff" opacity=".85"/>`;
+ s+=`<rect x="34" y="130" width="132" height="46" rx="10" fill="${p[0]}"/><rect x="52" y="92" width="96" height="40" rx="10" fill="${p[1]}"/><rect x="68" y="62" width="64" height="32" rx="10" fill="${p[0]}"/>`;
+ for(let x=42;x<=158;x+=16)s+=`<circle cx="${x}" cy="132" r="7" fill="#fff"/>`;
+ for(let x=58;x<=142;x+=14)s+=`<circle cx="${x}" cy="94" r="6" fill="#fff"/>`;
+ for(let k=0;k<14;k++)s+=`<rect x="${40+r(k+9)*118}" y="${138+r(k+19)*30}" width="7" height="3" rx="1.5" fill="${["#fff",p[1],"#ffd86b","#7ee0ff"][k%4]}" transform="rotate(${r(k)*180} ${40+r(k+9)*118} ${138+r(k+19)*30})"/>`;
+ s+=`<text x="100" y="124" font-size="30" text-anchor="middle">${TH[i%12][0]}</text><text x="100" y="170" font-size="22" text-anchor="middle">🎂</text>`;
+ s+=`<rect x="96" y="38" width="8" height="26" rx="3" fill="#fff" stroke="${p[0]}" stroke-width="1.5"/><ellipse class="flame" cx="100" cy="32" rx="5" ry="7" fill="#ffb400"/></svg>`;return s}
+const pic=i=>USE_PHOTOS?`<img src="images/cake-${i+1}.jpg" alt="${TH[i][2]}" loading="lazy" onerror="this.outerHTML=art(${i})">`:art(i);
+const tile=i=>`<button class="tile" data-th="${i}"><span class="im">${pic(i)}</span>${L==="ar"?TH[i][1]:TH[i][2]}</button>`;
+function paint(){
+ const h=document.documentElement;h.lang=L;h.dir=L==="ar"?"rtl":"ltr";
+ $("#brand").textContent="🎂 "+t("brand");$("#lang").textContent=L==="ar"?"EN":"عربي";
+ $("#nav").innerHTML=V.map(v=>`<a href="#${v}" data-v="${v}">${t(v)}</a>`).join("");
+ $$("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+ $("#g1").innerHTML=[0,1,2,3,4,5,6,7].map(tile).join("");$("#g2").innerHTML=TH.map((_,i)=>tile(i)).join("");
+ $("#hcake").innerHTML=art(0);$("#abart").innerHTML=art(11);
+ $("#mq").innerHTML=[...TH,...TH].map(x=>`<span>${x[0]}</span>`).join("");
+ const st=[1,2,3,4].map(i=>`<li>${t("s"+i)}</li>`).join("");$("#st1").innerHTML=st;$("#st2").innerHTML=st;
+ $("#posts").innerHTML=t("p").map((p,i)=>`<details><summary>${art(i+8)}${p[0]}</summary><p>${p[1]}</p></details>`).join("");
+ $("#cwa").href=wa();$("#wa").href=wa();form();route()}
+function route(){let h=location.hash.slice(1);if(!V.includes(h))h="home";
+ $$(".view").forEach(v=>v.classList.toggle("on",v.dataset.v===h));$$("nav a").forEach(a=>a.classList.toggle("cur",a.dataset.v===h));
+ window.scrollTo(0,0);motion()}
+function motion(){if(!window.gsap)return;gsap.registerPlugin(ScrollTrigger);
+ gsap.globalTimeline.clear();ScrollTrigger.getAll().forEach(k=>k.kill());
+ gsap.set(".rv,.tile,.card,details,.hc svg,.fl,#mq,.mq,.im,#wa,#brand",{clearProps:"all"});$("#bgf").innerHTML="";gsap.set(".flame",{attr:{ry:7}});$$(".cf").forEach(e=>e.remove());
+ $("#mo").setAttribute("aria-pressed",M);$("#mo").style.opacity=M?1:.5;
+ if(!M)return;
+ const v=$(".view.on"),home=v.dataset.v==="home";
+ gsap.from(v,{opacity:0,y:16,duration:.45});
+ const bg=$("#bgf"),em=["🎈","⭐","🎂","🧁","🎉","🍰","✨"];
+ for(let k=0;k<14;k++){const s=document.createElement("span");s.textContent=em[k%7];s.style.left=(Math.random()*92)+"%";s.style.top=(Math.random()*88)+"%";bg.appendChild(s);
+  gsap.to(s,{y:"random(-70,70)",x:"random(-40,40)",rotation:"random(-35,35)",duration:"random(3,6)",repeat:-1,yoyo:true,repeatRefresh:true,ease:"sine.inOut"})}
+ gsap.to(".view.on .im",{y:-7,repeat:-1,yoyo:true,duration:1.6,ease:"sine.inOut",stagger:{each:.2,from:"random"}});
+ gsap.to("#wa",{scale:1.14,repeat:-1,yoyo:true,duration:.7,ease:"sine.inOut"});
+ gsap.to("#brand",{rotation:-2,repeat:-1,yoyo:true,duration:1.3,ease:"sine.inOut"});
+ gsap.to(".flame",{attr:{ry:10,rx:4},repeat:-1,yoyo:true,duration:.22,ease:"sine.inOut",stagger:.1});
+ if(home){
+  gsap.from(".hc svg",{scale:.4,rotation:-12,opacity:0,duration:1.4,ease:"elastic.out(1,.5)"});
+  gsap.to(".hc svg",{y:-12,repeat:-1,yoyo:true,duration:2,ease:"sine.inOut",delay:1.4});
+  gsap.to(".fl",{y:-18,rotation:12,repeat:-1,yoyo:true,duration:1.4,stagger:.3,ease:"sine.inOut"});
+  gsap.to("#mq",{xPercent:-50,repeat:-1,duration:30,ease:"none"});
+  gsap.to(".hc",{y:-50,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom top",scrub:true}});
+  const hero=$("#hero"),cols=["#e83e7e","#ffd86b","#7ee0ff","#54e1a3","#b57bff"];
+  for(let k=0;k<22;k++){const c=document.createElement("i");c.className="cf";c.style.left=(Math.random()*100)+"%";c.style.background=cols[k%5];hero.appendChild(c);
+   gsap.to(c,{y:()=>hero.offsetHeight+50,rotation:360+Math.random()*360,x:"+=40",duration:3+Math.random()*3,repeat:-1,delay:Math.random()*3,ease:"none"})}}
+ gsap.utils.toArray(".view.on .rv,.view.on .tile,.view.on .card,.view.on details").forEach((el,i)=>{
+  gsap.from(el,{y:50,opacity:0,scale:.94,duration:.7,delay:(i%4)*.07,ease:"back.out(1.4)",scrollTrigger:{trigger:el,start:"top 92%",once:true}})})}
+const inp=(k,l,ty,x="")=>`<label for="${k}">${l}</label><input id="${k}" type="${ty}" value="${esc(S[k])}" ${x}>${E[k]?`<small class="er">${E[k]}</small>`:""}`;
+function form(){const s=S.step;
+ let h=`<div class="bar"><i style="width:${s*20}%"></i></div><h2>${t("f"+s)}</h2>`;
+ if(s===1)h+=inp("name",t("name"),"text")+inp("age",t("age"),"number",'min="1" max="18"');
+ if(s===2){h+=`<div class="chips">`+TH.map((x,i)=>`<button class="chip${S.interests.includes(i)?" sel":""}" data-int="${i}">${x[0]} ${L==="ar"?x[1]:x[2]}</button>`).join("")+`</div><label for="other">${t("other")}</label><input id="other" value="${esc(S.other)}">`}
+ if(s===3){h+=`<label for="flavor">${t("flavor")}</label><select id="flavor">${FL.map((x,i)=>`<option value="${i}"${S.flavor==i?" selected":""}>${L==="ar"?x[0]:x[1]}</option>`).join("")}</select>`+inp("guests",t("guests"),"number",'min="1"')+inp("tiers",t("tiers"),"number",'min="1" max="4"')+`<label for="msg">${t("msg")}</label><input id="msg" value="${esc(S.msg)}">`}
+ if(s===4){h+=inp("date",t("date"),"date",`min="${minDate()}"`)+inp("area",t("area"),"text")+`<label for="delivery">${t("pick")} / ${t("ship")}</label><select id="delivery"><option value="pick"${S.delivery==="pick"?" selected":""}>${t("pick")}</option><option value="ship"${S.delivery==="ship"?" selected":""}>${t("ship")}</option></select><label for="allergy">${t("allergy")}</label><input id="allergy" value="${esc(S.allergy)}"><p class="note">${t("ok")}</p>`}
+ if(s===5){const sg=["topper","candle",S.guests>=15?"cup":"fav"];
+  h+=`<label>${t("adds")}</label><div class="chips">`+AD.map(a=>`<button class="chip${S.addons.includes(a[0])?" sel":""}" data-ad="${a[0]}">${sg.includes(a[0])?"✨ ":""}${L==="ar"?a[1]:a[2]}</button>`).join("")+`</div><p class="note">✨ = ${t("sug")}</p><h2>${t("ptitle")}</h2><pre>${esc(msg())}</pre>`}
+ h+=`<div class="row">${s>1?`<button class="alt" data-go="-1">${t("back")}</button>`:"<span></span>"}${s<5?`<button data-go="1">${t("next")}</button>`:`<a class="btn" target="_blank" rel="noopener" href="${wa(msg())}">${t("send")}</a>`}</div>`;
+ $("#form").innerHTML=h}
+function msg(){const th=S.interests.map(i=>L==="ar"?TH[i][1]:TH[i][2]).join("، ");const ad=S.addons.map(k=>{const a=AD.find(x=>x[0]===k);return L==="ar"?a[1]:a[2]}).join("، ");
+ return [t("m0"),"",t("name")+": "+S.name,t("age")+": "+S.age,t("f2")+": "+th+(S.other?" | "+S.other:""),t("flavor")+": "+FL[S.flavor][L==="ar"?0:1],t("guests")+": "+S.guests,t("tiers")+": "+S.tiers,S.msg?t("msg")+": "+S.msg:"",t("date")+": "+S.date,t("area")+": "+S.area,(S.delivery==="ship"?t("ship"):t("pick")),S.allergy?t("allergy")+": "+S.allergy:"",ad?t("adds")+": "+ad:""].filter(x=>x!=="").join("\n")}
+function grab(){["name","age","other","flavor","guests","tiers","msg","date","area","delivery","allergy"].forEach(k=>{const e=$("#"+k);if(e)S[k]=e.value})}
+function check(){const e={},s=S.step;
+ if(s===1){if(!S.name)e.name=t("req");if(!S.age||S.age<1||S.age>18)e.age=t("req")}
+ if(s===4){if(!S.date)e.date=t("req");else if(S.date<minDate())e.date=t("dmin");else if(C.blocked.includes(S.date))e.date=t("dbook");if(!S.area)e.area=t("req")}
+ return e}
+function stepAnim(){if(M&&window.gsap)gsap.from("#form > *",{x:L==="ar"?-40:40,opacity:0,duration:.45,stagger:.05,ease:"power2.out"})}
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-go],[data-int],[data-ad],[data-th],#lang,#mo");if(!b)return;
+ if(b.id==="mo"){M=!M;motion();return}
+ if(b.id==="lang"){grab();L=L==="ar"?"en":"ar";try{localStorage.setItem("nc-lang",L)}catch(e){}paint();return}
+ if(b.dataset.th!==undefined){S.interests=[+b.dataset.th];S.step=1;E={};form();location.hash="design";return}
+ if(b.dataset.int!==undefined){const i=+b.dataset.int,a=S.interests,p=a.indexOf(i);p<0?a.push(i):a.splice(p,1);b.classList.toggle("sel");if(M)gsap.fromTo(b,{scale:.85},{scale:1,duration:.5,ease:"elastic.out(1,.4)"});return}
+ if(b.dataset.ad){const k=b.dataset.ad,a=S.addons,p=a.indexOf(k);p<0?a.push(k):a.splice(p,1);b.classList.toggle("sel");$("#form pre").textContent=msg();const l=$("#form a.btn");if(l)l.href=wa(msg());return}
+ if(b.dataset.go){grab();const d=+b.dataset.go;if(d>0){E=check();if(Object.keys(E).length){form();return}}E={};S.step+=d;form();window.scrollTo(0,0);stepAnim()}});
+document.addEventListener("mouseover",ev=>{const x=ev.target.closest(".tile");if(x&&M&&!x.contains(ev.relatedTarget))gsap.to(x,{rotation:-3,scale:1.06,duration:.3,ease:"back.out(2)"})});
+document.addEventListener("mouseout",ev=>{const x=ev.target.closest(".tile");if(x&&M&&!x.contains(ev.relatedTarget))gsap.to(x,{rotation:0,scale:1,duration:.3})});
+addEventListener("hashchange",route);
+paint();
+</script></body></html>
