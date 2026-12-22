@@ -1,70 +1,74 @@
-NOUR jolie cakes 🎂
+# NOUR jolie cakes 🎂
 
-A bilingual, responsive website concept for a custom children's birthday cake business.
+A bilingual (Arabic / English), responsive website concept for a custom children's birthday cake business.
 
-Live Website: https://normono15.github.io/NOUR-jolie-cakes/
+## 🔗 Live Demo
 
-Overview
+**[Visit the website](https://normono15.github.io/NOUR-jolie-cakes/)**
 
-NOUR jolie cakes presents a simple way for customers to explore birthday cake themes, describe a custom cake, and send an order request through WhatsApp. The interface supports Arabic and English and is designed for mobile and desktop screens.
+<!-- Screenshots: on GitHub, click the pencil icon, drag your desktop and mobile screenshots below this line, then delete this comment. -->
 
-Features
+## Overview
 
-- Arabic and English interface with RTL and LTR layouts.
-- Responsive single-page navigation.
-- Gallery of 12 illustrated birthday cake themes.
-- Five-step cake request form.
-- WhatsApp integration for sending order requests.
-- Blog section with birthday and party-planning tips.
-- GSAP animations with an animation toggle.
-- Light and dark color schemes through CSS.
-- Keyboard-visible focus styling.
+Customers can explore birthday cake themes, describe a custom cake for their child, and send an order request through WhatsApp.
 
-Technologies Used
+## ✨ Features
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- GSAP 3
+- Arabic and English interface with RTL and LTR layouts
+- Responsive single-page navigation for mobile and desktop
+- Gallery of 12 illustrated birthday cake themes
+- Five-step custom cake request form with suggested add-ons
+- Date checks: minimum 3 days’ notice and blocked booked dates
+- Order request sent through WhatsApp
+- Blog with birthday and party-planning tips
+- GSAP animations with an on/off toggle
+- Automatic light and dark color schemes
+- Visible keyboard focus styling
+
+## 🛠️ Built With
+
+- HTML5, CSS3 and vanilla JavaScript
+- GSAP 3 (with ScrollTrigger)
 - Google Fonts (Cairo)
 - WhatsApp Click-to-Chat
 - GitHub Pages
 
-Project Structure
+## 📁 Project Structure
 
-- "index.html" — Main website and application code.
-- "README.md" — Project documentation.
-- "images/" — Optional real cake photographs.
+| Path | Description |
+|---|---|
+| `index.html` | Website and application code |
+| `README.md` | Project documentation |
+| `images/` | Optional folder for real photos (`cake-1.jpg` to `cake-12.jpg`) |
 
-The gallery currently uses illustrated placeholders when real cake images are unavailable.
+Illustrated placeholders are shown when real cake photos are not available.
 
-Run Locally
+## 🚀 Run Locally
 
 1. Clone or download this repository.
-2. Open "index.html" in a modern browser.
-3. An internet connection is required for externally hosted GSAP libraries and Google Fonts.
+2. Open `index.html` in a modern browser.
 
-Order Process and Current Limitations
+An internet connection is required to load GSAP and Google Fonts.
 
-The form prepares a WhatsApp message containing the customer's selected details. It sends an order request, not an automatically confirmed booking.
+## 📝 Order Process and Current Limitations
 
-- The business must confirm availability, final price, and delivery details directly with the customer.
-- There is currently no backend, database, online payment, or automatic booking-management system.
-- Booking-date restrictions are currently configured in the front-end code and need maintenance.
-- Product images, prices, delivery areas, allergy information, and business policies should be confirmed by the business.
+The form prepares a WhatsApp message with the customer's details. It sends an **order request**, not a confirmed booking.
 
-Deployment
+- The business confirms availability, final price, deposit and delivery directly with the customer.
+- There is no backend, database, online payment or booking management system yet.
+- Booked dates are listed manually in the code and must be updated there.
+- Images, prices, delivery areas, allergy information and policies need the business's confirmation.
 
-Published using GitHub Pages:
+## 🗺️ Planned Improvements
 
-https://normono15.github.io/NOUR-jolie-cakes/
+- Real product photography
+- Clearer product and delivery information
+- Easier booking date management
+- Accessibility checks
+- Performance and SEO improvements
 
-Developer
+## 👨‍💻 Developer
 
-Mohamed Nour
+**Mohamed Nour** ([@normono15](https://github.com/normono15))
 
-Created as a practical web-development project demonstrating bilingual interface design, responsive front-end development, interactive JavaScript forms, animation, and WhatsApp integration.
-
----
-
-This project is a work in progress. Planned improvements include real product photography, clearer product and delivery information, more robust booking-date management, accessibility checks, and performance and SEO refinements.
+A practical project demonstrating bilingual interface design, responsive front-end development, interactive forms, animation and WhatsApp integration.
